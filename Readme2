@@ -1,0 +1,88 @@
+# 🧮 Calculadora Web
+
+**Versión:** 1.0  
+**Fecha:** Febrero 2026
+
+---
+
+## 📖 Descripción
+
+Esta aplicación es una **calculadora web** sencilla e intuitiva, diseñada para realizar operaciones matemáticas básicas directamente desde el navegador. No requiere instalación ni conexión a internet: basta con abrir el archivo `index.html` en cualquier navegador moderno.
+
+Ideal para estudiantes que están aprendiendo desarrollo web, ya que combina HTML, CSS y JavaScript en un único proyecto funcional.
+
+---
+
+## ⚙️ Funciones principales
+
+### ➕ Suma
+Permite sumar dos o más números introducidos por el usuario.
+
+### ➖ Resta
+Calcula la diferencia entre dos valores numéricos.
+
+### ✖️ Multiplicación
+Multiplica los valores seleccionados y muestra el resultado al instante.
+
+### ➗ División
+Divide el primer número entre el segundo. Si el divisor es cero, muestra un mensaje de error.
+
+### 🔄 Borrar / Limpiar
+Botón que reinicia la pantalla de la calculadora y permite comenzar una nueva operación desde cero.
+
+### 📟 Pantalla de resultados
+Muestra en tiempo real los números introducidos y el resultado de la operación.
+
+---
+
+## 🗂️ Estructura del proyecto
+
+El proyecto consta de un único archivo principal:
+
+- `index.html` — Contiene la estructura, el estilo visual y la lógica de la calculadora.
+
+---
+
+## 🚀 Cómo usar la calculadora
+
+1. Abre el archivo `index.html` en tu navegador.
+2. Haz clic en los botones numéricos para introducir un número.
+3. Selecciona la operación deseada (`+`, `-`, `×`, `÷`).
+4. Introduce el segundo número.
+5. Pulsa `=` para obtener el resultado.
+6. Usa el botón `C` o `AC` para limpiar y empezar de nuevo.
+
+---
+
+## 🎓 Conceptos de programación que puedes aprender
+
+Con este proyecto podrás practicar y entender:
+
+- Estructura básica de un documento **HTML**
+- Diseño visual con **CSS** (botones, colores, disposición en cuadrícula)
+- Lógica de programación con **JavaScript** (funciones, eventos, condiciones)
+- Manejo de entradas del usuario y actualización dinámica del DOM
+
+---
+
+## 📋 Tareas pendientes
+
+- [x] Añadir funciones de memoria
+- [ ] Incluir conversión de binario a hex
+- [ ] Añadir pin de usuario
+
+---
+
+## 🖼️ Imagen desde una URL
+
+![Microprocesador 6502](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/MOS_6502AD_4585_top.jpg/800px-MOS_6502AD_4585_top.jpg)
+
+> *El microprocesador MOS 6502, uno de los chips más influyentes de la historia de la informática.*
+
+---
+
+## 📝 Notas
+
+> En Markdown no decides cómo se ve, decides qué es cada cosa.
+
+Este proyecto es perfecto para dar tus primeros pasos en el desarrollo web. ¡Anímate a modificarlo y mejorarlo!
